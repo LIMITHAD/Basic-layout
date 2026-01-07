@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIT-Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- nav starts -->
+    <div class="navbar navbar-dark bg-dark">
+        <div class="container-fluid">
+            <span class="navbar-brand">BIT</span>
+            <a href="login.html" class="btn btn-danger btn-sm">Logout</a>
+        </div>
+    </div>
+    <!-- nav-ends -->
+    <div class="container-fluid">
+        <div class="row">
+        <!-- sidebar starts -->
+            <div class="col-md-2 bg-light vh-100 p-3">
+                <ul class="nav flex-column">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="dashboard.html">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">student</a>
+                    </li>
+                    <!-- <li class="nav-item">
+                        <a class="nav-link" href="department.html">Department</a>
+                    </li> -->
+                </ul>
+            </div>
+            <!-- sidebar-ends -->
+             <!-- main-content -->
+             <div class="col-md-10 p-4">
+                <h3>Students</h3>
+                <!-- form -->
+                <form action="">   
+                    <div class="mb-3">
+                        <label for="name" class="form-label">NAME</label>
+                        <input type="text" id="name" name="name" class="form-control">
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="text" id="email" name="email" class="form-control">
+                    </div>
+                    <div>
+                        <label for="Email" class="form-label">Email</label>
+                        <input type="text" id="email" name="email" class="form-control">
+                    </div>
+                    <div>
+                        <label for="message" class="form-label">Address</label>
+                        <textarea name="message id=message" class="form-control"></textarea>
+                    </div>
+                    <div> <br>
+                        <botton type="submit" class="btn btn-success">save</botton>
+                    </div> 
+                </form>
+                <!-- form-ends -->
+             
+            <!-- table -->
+             <div class="row mb-3">
+                <h3>Student List</h3>
+                <table class="table table-hover">
+                    <tr>
+                        <th>S.no</th>
+                        <th>student Name</th>
+                        <th>Register Email</th>
+                        <th>Address</th>
+                        <th></th>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>limitha d</td>
+                        <td>limitha@gmail.com</td>
+                        <td>hallatty village</td>
+                        <td>
+                            <button class="btn btn-warning">edit</button> &nbsp; 
+                            <button class="btn btn-danger">Delete</button>
+                        </td>
+                    </tr>
+
+                </table>-
+             </div>
+             <!-- table-ends -->
+             </div>
+        </div>
+    </div>
+</body>
+</html>
